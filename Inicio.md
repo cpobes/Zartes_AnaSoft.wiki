@@ -1,3 +1,12 @@
 # Welcome to the zartes software wiki!
 
 ![](http://www.vinkkbh.com/img/not.ico)
+
+Proyectos en desarrollo:
+* Ajustes de Transiciones R(T)
+* Simulaciones IV
+* Simulaciones de Z(w)
+* Análisis de curvas IV
+* Análisis de datos de Z(w)
+* Simulaciones de Ruido
+* Análisis de datos de Ruido
