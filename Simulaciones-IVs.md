@@ -8,3 +8,8 @@
 - Definición de las condiciones de estabilidad del sistema
 - Cálculo de la respuesta del sistema a impulso
 - Definición de las opciones de visualización
+
+
+1. hola
+2. hello
+2.1 ya
