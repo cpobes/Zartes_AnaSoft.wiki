@@ -8,5 +8,5 @@ Proyectos en desarrollo:
 * Simulaciones de Z(w)
 * Análisis de curvas IV
 * Análisis de datos de Z(w)
-* Simulaciones de Ruido
+* [Simulaciones de Ruido](https://github.com/cpobes/Zartes_AnaSoft/wiki/Simulaciones-de-Ruido)
 * Análisis de datos de Ruido
