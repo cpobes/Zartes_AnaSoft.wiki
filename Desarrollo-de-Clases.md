@@ -8,6 +8,5 @@ térmico, pero en realidad la clase ThermalModel podría servir también para la
 originalmente la definición vieja de operating point, que es totalmente cumbersome.
 
 Defino una secuencia de clases para gestionar los puntos de operación: 
-- _BasicOperatingPoint > GeneralDynamicOperatingPointClass > ModelDependentOperatingPointClass_
-Estas clases sí usan herencia de forma que los parámetros básicos no hace falta redefinirlos en cada clase, sólo se añade lo nuevo. Sigue faltando 
+- _BasicOperatingPoint > GeneralDynamicOperatingPointClass > ModelDependentOperatingPointClass_: Estas clases sí usan herencia de forma que los parámetros básicos no hace falta redefinirlos en cada clase, sólo se añade lo nuevo. Sigue faltando 
 convertir en clase el SETUP, tanto el TES como el circuito. 
