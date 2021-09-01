@@ -10,3 +10,4 @@ Proyectos en desarrollo:
 * Análisis de datos de Z(w)
 * [Simulaciones de Ruido](https://github.com/cpobes/Zartes_AnaSoft/wiki/Simulaciones-de-Ruido)
 * Análisis de datos de Ruido
+* [Desarrollo de Clases](https://github.com/cpobes/Zartes_AnaSoft/wiki/Desarrollo-de-Clases)
