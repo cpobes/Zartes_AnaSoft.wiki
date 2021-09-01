@@ -1,3 +1,5 @@
+#Descripción del proceso de rediseño de softare con clases
+
 Estamos rediseñando toda la estructura de software basada en clases. 
 Comencé con una clase básica BasicAnalisisClass y BasicTESGeometryClass. 
 - _BasicAnalisisClass_: Carga una estructura vieja de datos en una clase. He ido añadiendo métodos para reajustar Zs y ruidos y pintar de forma más cómoda
