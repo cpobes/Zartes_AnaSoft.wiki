@@ -1,4 +1,4 @@
-#Descripción del proceso de rediseño de softare con clases
+# Descripción del proceso de rediseño de softare con clases
 
 Estamos rediseñando toda la estructura de software basada en clases. 
 Comencé con una clase básica BasicAnalisisClass y BasicTESGeometryClass. 
